@@ -526,10 +526,6 @@
       outline-color: var(--color-amber-50);
     }
   }
-  @media (width >= 48rem) {
-    .md\:grid {
-      display: grid;
-    }
   @media (width >= 40rem) {
     .sm\:\!hidden {
       display: none !important;
