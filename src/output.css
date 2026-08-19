@@ -237,6 +237,9 @@
   .grid {
     display: grid;
   }
+  .hidden {
+    display: none;
+  }
   .table {
     display: table;
   }
@@ -526,6 +529,24 @@
   @media (width >= 48rem) {
     .md\:grid {
       display: grid;
+    }
+  @media (width >= 40rem) {
+    .sm\:\!hidden {
+      display: none !important;
+    }
+  }
+  @media (width >= 48rem) {
+    .md\:\!hidden {
+      display: none !important;
+    }
+    .md\:flex {
+      display: flex;
+    }
+    .md\:grid {
+      display: grid;
+    }
+    .md\:hidden {
+      display: none;
     }
     .md\:w-\[350px\] {
       width: 350px;
